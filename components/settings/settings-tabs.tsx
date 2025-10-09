@@ -34,11 +34,11 @@ export function SettingsTabs() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-2">
                 <Label htmlFor="username">Username</Label>
-                <Input id="username" defaultValue="johndoe" />
+                <Input id="username" defaultValue="yantb" />
               </div>
               <div className="space-y-2">
                 <Label htmlFor="email">Email</Label>
-                <Input id="email" type="email" defaultValue="john.doe@legalhub.com" />
+                <Input id="email" type="email" defaultValue="yantb1945@gmail.com" />
               </div>
             </div>
 

@@ -13,7 +13,7 @@ export function ProfileHeader() {
           <div className="flex flex-col items-center md:items-start">
             <Avatar className="w-24 h-24 mb-4">
               <AvatarImage src="/placeholder.svg?height=96&width=96" />
-              <AvatarFallback className="bg-primary text-primary-foreground text-2xl">JD</AvatarFallback>
+              <AvatarFallback className="bg-primary text-primary-foreground text-2xl">YB</AvatarFallback>
             </Avatar>
             <Button variant="outline" size="sm">
               Ubah Foto
@@ -24,7 +24,7 @@ export function ProfileHeader() {
           <div className="flex-1">
             <div className="flex flex-col md:flex-row md:items-start md:justify-between mb-4">
               <div>
-                <h1 className="text-2xl font-bold mb-2">John Doe, S.H., M.H.</h1>
+                <h1 className="text-2xl font-bold mb-2">Yanto Bushi, S.H., M.H.</h1>
                 <div className="flex flex-wrap gap-2 mb-3">
                   <Badge className="bg-primary text-primary-foreground">Advokat Senior</Badge>
                   <Badge variant="outline">Hukum Pidana</Badge>
@@ -39,7 +39,7 @@ export function ProfileHeader() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Mail className="w-4 h-4" />
-                john.doe@legalhub.com
+                yantb.doe@legalhub.com
               </div>
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
                 <Phone className="w-4 h-4" />

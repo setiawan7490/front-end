@@ -61,7 +61,7 @@ export function Sidebar({ userRole = "lawyer" }: SidebarProps) {
             <ScalesIcon className="w-5 h-5 text-primary-foreground" />
           </div>
           <span className="font-bold text-lg text-sidebar-foreground">
-            {userRole === "lawyer" ? "LawPro" : "LegalConsult"}
+            {userRole === "lawyer" ? "MyAdvokat" : "LegalConsult"}
           </span>
         </div>
       </div>

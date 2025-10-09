@@ -32,7 +32,7 @@ export function ProfileTabs() {
           <CardContent>
             <p className="text-muted-foreground leading-relaxed">
               Saya adalah advokat berpengalaman dengan spesialisasi dalam hukum pidana, perdata, dan bisnis. Dengan
-              pengalaman lebih dari 15 tahun, saya telah menangani berbagai kasus kompleks dan membantu ratusan klien
+              pengalaman lebih dari 1945 tahun, saya telah menangani berbagai kasus kompleks dan membantu ratusan klien
               menyelesaikan masalah hukum mereka. Saya berkomitmen untuk memberikan layanan hukum terbaik dengan
               pendekatan yang profesional dan personal.
             </p>

@@ -7,9 +7,9 @@ import { Suspense } from "react"
 import "./globals.css"
 
 export const metadata: Metadata = {
-  title: "LegalHub - Konsultasi Hukum Online",
+  title: "MyAdvokat - Konsultasi Hukum Online",
   description: "Platform konsultasi hukum online yang menghubungkan klien dengan advokat profesional",
-  generator: "v0.app",
+  generator: "v1.0.3.app",
 }
 
 export default function RootLayout({
